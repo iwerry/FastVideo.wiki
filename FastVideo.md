@@ -1,4 +1,6 @@
-Link for access: [FastVideo](https://heroic-chimera-a9c40b.netlify.app/)
+# FastVideo 
+
+![FastVideo_Werry](https://github.com/user-attachments/assets/4fcf0d82-53fb-461e-999d-863c096fd91d)
 
 Overview
 FastVideo is a fast and lightweight video player designed for Windows users, created with an emphasis on simplicity, responsiveness, and functionality. Built to optimize the viewing experience, it opens video files instantly, adapts display settings based on video orientation, and offers a range of interactive shortcuts and features to enhance video navigation, editing, and overall usability.
@@ -31,23 +33,22 @@ With FastVideo, users can expect a professional, feature-rich video player optim
 
 From basic playback to advanced editing, FastVideo is designed to bring an all-encompassing, high-quality viewing and editing experience.
 
-Installation Guide
-To install FastVideo from GitHub:
+Windows Installation Guide
+# To install FastVideo from GitHub:
 
-Clone the repository:
-bash
-Copy code
-git clone https://github.com/username/FastVideo.git
-Navigate to the project folder:
-bash
-Copy code
+1 - Clone the repository: 
+git clone https://github.com/iwerry/FastVideo.git
+
+2 - Navigate to the project folder:
 cd FastVideo
-Install dependencies (ensure Node.js is installed):
-bash
-Copy code
+
+3 - Install dependencies (ensure Node.js is installed):
 npm install
-Start the application:
-bash
-Copy code
+
+4 - Start the application:
 npm start
-Access FastVideo on localhost:3000 after the server launches.
+
+5 - Access FastVideo on localhost:3000 after the server launches.
+
+Enjoy an enhanced viewing experience with FastVideo, the ultimate tool by Werry Rodrigues!
+
